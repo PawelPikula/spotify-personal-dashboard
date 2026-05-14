@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets — NIE commitować
+.env
+.env.local
+.cache
+.cache-*
+
+# Data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.json
+*.parquet
+!data/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Notebooks
+.ipynb_checkpoints/

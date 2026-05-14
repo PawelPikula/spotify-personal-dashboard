@@ -1,0 +1,22 @@
+[project]
+name = "spotify-personal-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.102.0",
+    "openai>=2.36.0",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "python-dotenv>=1.2.2",
+    "spotipy>=2.26.0",
+    "streamlit>=1.57.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "ruff>=0.15.12",
+]
